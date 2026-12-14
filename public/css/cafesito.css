@@ -1,0 +1,326 @@
+/* =========================================================
+   CAFESITO — Tema cálido de cafetería
+   Hecho por Antwan Ahumada
+   ========================================================= */
+
+:root {
+    --cafe-oscuro:     #2C1810;
+    --cafe-medio:      #4A2C1A;
+    --cafe-caramelo:   #C17F59;
+    --cafe-crema:      #F7F1E8;
+    --cafe-leche:      #FFF9F0;
+    --cafe-beige:      #EDE4D6;
+    --cafe-borde:      #E0D4C4;
+    --cafe-texto:      #3D2B1F;
+    --cafe-suave:      #8B7355;
+    --cafe-exito:      #5C8A4D;
+    --cafe-sombra:     0 8px 30px rgba(44, 24, 16, 0.08);
+    --cafe-sombra-lg:  0 20px 50px rgba(44, 24, 16, 0.12);
+    --fuente-titulo:   'Playfair Display', Georgia, serif;
+    --fuente-texto:    'Nunito', system-ui, -apple-system, sans-serif;
+    --radio:           16px;
+    --radio-sm:        10px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body { min-height: 100%; }
+
+body {
+    background: var(--cafe-crema);
+    color: var(--cafe-texto);
+    font-family: var(--fuente-texto);
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, .marca {
+    font-family: var(--fuente-titulo);
+    font-weight: 700;
+    color: var(--cafe-oscuro);
+}
+
+/* ---------- Marca ---------- */
+.marca {
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    color: var(--cafe-oscuro);
+    font-size: 1.35rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.marca:hover { color: var(--cafe-caramelo); }
+
+.marca .icono-cafe {
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.etiqueta {
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--cafe-suave);
+    font-weight: 600;
+}
+
+.texto-suave { color: var(--cafe-suave) !important; }
+
+/* ---------- Botones ---------- */
+.btn-cafe {
+    background: linear-gradient(135deg, var(--cafe-caramelo), #A86B48);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    font-size: 0.95rem;
+    padding: 0.9rem 1.8rem;
+    transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+    box-shadow: 0 4px 15px rgba(193, 127, 89, 0.35);
+}
+
+.btn-cafe:hover, .btn-cafe:focus {
+    color: #fff;
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(193, 127, 89, 0.45);
+}
+
+.btn-cafe-linea {
+    background: transparent;
+    color: var(--cafe-medio);
+    border: 2px solid var(--cafe-borde);
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    padding: 0.55rem 1.2rem;
+    transition: all 0.2s;
+}
+
+.btn-cafe-linea:hover {
+    border-color: var(--cafe-caramelo);
+    color: var(--cafe-caramelo);
+    background: rgba(193, 127, 89, 0.06);
+}
+
+/* ---------- Formularios ---------- */
+.form-label {
+    font-size: 0.8rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--cafe-suave);
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+}
+
+.form-control.cafe-input {
+    background: var(--cafe-leche);
+    color: var(--cafe-texto);
+    border: 2px solid var(--cafe-borde);
+    border-radius: var(--radio-sm);
+    padding: 0.85rem 1.1rem;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control.cafe-input:focus {
+    background: #fff;
+    border-color: var(--cafe-caramelo);
+    box-shadow: 0 0 0 4px rgba(193, 127, 89, 0.15);
+    color: var(--cafe-texto);
+}
+
+.form-control.cafe-input::placeholder { color: #B8A99A; }
+
+.form-check-input {
+    background-color: var(--cafe-leche);
+    border: 2px solid var(--cafe-borde);
+    border-radius: 4px;
+    width: 1.15em;
+    height: 1.15em;
+}
+
+.form-check-input:checked {
+    background-color: var(--cafe-caramelo);
+    border-color: var(--cafe-caramelo);
+}
+
+.btn-ojo {
+    background: var(--cafe-beige);
+    border: 2px solid var(--cafe-borde);
+    border-left: 0;
+    color: var(--cafe-suave);
+    border-radius: 0 var(--radio-sm) var(--radio-sm) 0;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0 1rem;
+    transition: color 0.2s, background 0.2s;
+}
+
+.btn-ojo:hover { color: var(--cafe-caramelo); background: #fff; }
+
+.input-group .cafe-input {
+    border-right: 0;
+    border-radius: var(--radio-sm) 0 0 var(--radio-sm);
+}
+
+/* ---------- Login ---------- */
+.login-lado-marca {
+    background:
+        radial-gradient(ellipse at 30% 20%, rgba(193, 127, 89, 0.25) 0%, transparent 60%),
+        linear-gradient(160deg, #3D2415 0%, #1A0F0A 100%);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.login-lado-marca::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C17F59' fill-opacity='0.06'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    opacity: 0.5;
+}
+
+.login-lado-marca > * { position: relative; z-index: 1; }
+
+.login-gigante {
+    font-family: var(--fuente-titulo);
+    font-weight: 700;
+    font-size: clamp(3rem, 8vw, 5.5rem);
+    line-height: 1.05;
+    color: #fff;
+}
+
+.login-gigante span {
+    color: var(--cafe-caramelo);
+}
+
+.login-caja {
+    width: 100%;
+    max-width: 420px;
+    background: #fff;
+    border-radius: 24px;
+    padding: 2.5rem;
+    box-shadow: var(--cafe-sombra-lg);
+}
+
+/* ---------- Panel / Nav ---------- */
+.cafe-nav {
+    background: #fff;
+    border-bottom: 1px solid var(--cafe-borde);
+    box-shadow: 0 2px 12px rgba(44, 24, 16, 0.04);
+}
+
+.cafe-insignia {
+    background: linear-gradient(135deg, var(--cafe-caramelo), #A86B48);
+    color: #fff;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 700;
+    padding: 0.35rem 0.85rem;
+    border-radius: 50px;
+}
+
+.cafe-tarjeta {
+    background: #fff;
+    border: 1px solid var(--cafe-borde);
+    border-radius: var(--radio);
+    padding: 1.5rem;
+    height: 100%;
+    box-shadow: var(--cafe-sombra);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cafe-tarjeta:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--cafe-sombra-lg);
+}
+
+.cafe-tarjeta .valor {
+    font-family: var(--fuente-titulo);
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: var(--cafe-oscuro);
+    margin-top: 0.35rem;
+    word-break: break-word;
+}
+
+.cafe-punto {
+    display: inline-block;
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 50%;
+    background: var(--cafe-exito);
+    margin-right: 0.45rem;
+    box-shadow: 0 0 0 3px rgba(92, 138, 77, 0.2);
+}
+
+.cafe-modulo {
+    background: #fff;
+    border: 1px solid var(--cafe-borde);
+    border-radius: var(--radio);
+    padding: 1.2rem 1.15rem;
+    height: 100%;
+    transition: all 0.2s;
+    text-align: center;
+}
+
+.cafe-modulo:hover {
+    border-color: var(--cafe-caramelo);
+    box-shadow: 0 6px 20px rgba(193, 127, 89, 0.12);
+}
+
+.cafe-modulo .codigo {
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    color: var(--cafe-suave);
+    font-weight: 700;
+}
+
+.cafe-modulo .nombre {
+    color: var(--cafe-oscuro);
+    font-family: var(--fuente-titulo);
+    font-weight: 600;
+    font-size: 1.05rem;
+    margin-top: 0.25rem;
+}
+
+/* ---------- Alertas ---------- */
+.alert-cafe {
+    background: #fff;
+    border: 1px solid var(--cafe-borde);
+    border-left: 4px solid var(--cafe-caramelo);
+    color: var(--cafe-texto);
+    border-radius: var(--radio-sm);
+    font-size: 0.95rem;
+}
+
+/* ---------- Footer crédito ---------- */
+.cafe-footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    color: var(--cafe-suave);
+    font-size: 0.8rem;
+    letter-spacing: 0.03em;
+}
+
+.cafe-footer a {
+    color: var(--cafe-caramelo);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.cafe-footer a:hover { text-decoration: underline; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 575.98px) {
+    .cafe-tarjeta { padding: 1.2rem; }
+    .login-caja { padding: 1.75rem; border-radius: 18px; }
+}
